@@ -1,5 +1,5 @@
 # Welcome to the PuckAMaze wiki!
-## Controls:
+## Controls
 * w : move Pacman up
 * a : move Pacman left
 * s : move Pacman down
